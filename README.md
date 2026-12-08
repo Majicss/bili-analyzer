@@ -1,4 +1,4 @@
-# Bili Analyzer｜B 站弹幕与评论分析
+# BiliAnalyzer:B站UGC洞察实验室
 
 ## 一句话定位
 
