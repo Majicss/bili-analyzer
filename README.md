@@ -14,9 +14,6 @@
 
 <img src="images/02-video-analysis.png" alt="视频分析页：图表和互动文本" width="800">
 
-<details>
-<summary>更多界面：登录、时间曲线、词云、用户分布和情感占比</summary>
-
 <img src="images/08-login.png" alt="登录界面" width="800">
 
 <img src="images/03-danmaku-volume.png" alt="弹幕发送量随视频进度的变化" width="800">
@@ -29,8 +26,6 @@
 
 <img src="images/04-sentiment-analysis.png" alt="弹幕情感占比" width="800">
 
-</details>
-
 ## 怎么看风险结果
 
 分析页可以按风险筛选文本，点开一条就能对照原文和模型评分。吐槽、引用和反讽容易被误判，所以评分适合帮人挑出要复看的内容，不当作审核结论。
@@ -39,12 +34,7 @@
 
 <img src="images/05-violence-detection.png" alt="风险概率分布和弹幕筛选" width="800">
 
-<details>
-<summary>查看评论风险分析示例</summary>
-
 <img src="images/12-comment-violence.png" alt="评论风险分析与样本数" width="800">
-
-</details>
 
 ## 把分析带走
 
@@ -62,12 +52,7 @@
 
 前端用 Vue 3、Vite 和 ECharts。后端用 Django，通过 B 站公开接口采集数据，不需要登录 B 站，也不获取私信或其他非公开内容。同一个视频的弹幕、评论和分析结果按 BV 号放在一份 SQLite 缓存里。公开仓库不含原始样本数据库。
 
-<details>
-<summary>查看架构图</summary>
-
 <img src="images/07-architecture-diagram.png" alt="项目架构：采集、分析、展示和报告" width="800">
-
-</details>
 
 ## 本地配置
 
