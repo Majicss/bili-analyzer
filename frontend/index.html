@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="no-referrer">
+  <meta name="referrer" content="never">
+  <!-- 使用 ECharts 5（与 try.html demo 相同的版本），以支持 universalTransition 等新特性 -->
+  <script type="text/javascript" src="https://cdn.bootcdn.net/ajax/libs/echarts/5.5.0/echarts.min.js"></script>
+  <!-- 中国地图（兼容 ECharts 5） -->
+  <script type="text/javascript" src="https://assets.pyecharts.org/assets/maps/china.js"></script>
+  <!-- 词云插件：须放在 /assets/ 下，与 Django STATIC_URL 一致，否则局域网通过 IP 访问时 /js/ 无法被后端提供 -->
+  <script type="text/javascript" src="/assets/js/echarts-wordcloud.min.js"></script>
+  <title>加载中...</title>
+</head>
+
+<body class="bg-[var(--body-bg)]">
+  <div id="app"></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
