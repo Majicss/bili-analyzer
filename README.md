@@ -4,6 +4,8 @@
 
 [▶ 观看答辩与演示视频](docs/defense-demo.md) · 全长 8:49，想直接看操作，可以跳到 4:48。
 
+<img src="images/08-login.png" alt="登录界面" width="800">
+
 <img src="images/01-homepage-dashboard.png" alt="BiliAnalyzer 首页总览" width="800">
 
 ## 从一条视频开始
@@ -13,8 +15,6 @@
 弹幕按**视频进度**统计，评论按**发布时间**统计。两条时间轴各管一件事，所以分别画图。页面也区分平台显示的评论总数和实际采集到的样本数；图表和报告用的是后者。
 
 <img src="images/02-video-analysis.png" alt="视频分析页：图表和互动文本" width="800">
-
-<img src="images/08-login.png" alt="登录界面" width="800">
 
 <img src="images/03-danmaku-volume.png" alt="弹幕发送量随视频进度的变化" width="800">
 
