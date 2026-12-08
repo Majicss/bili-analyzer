@@ -6,9 +6,9 @@
 
 演示视频：[▶ 观看完整视频](docs/defense-demo.md)，全片 8 分 49 秒，从一条视频链接讲到弹幕趋势、评论情感和可导出的分析报告。
 
-![登录界面](images/08-login.png)
+<img src="images/08-login.png" alt="登录界面" width="800">
 
-![首页总览：视频、弹幕、评论与风险指标](images/01-homepage-dashboard.png)
+<img src="images/01-homepage-dashboard.png" alt="首页总览：视频、弹幕、评论与风险指标" width="800">
 
 ---
 
